@@ -1,0 +1,223 @@
+.btn-hover:hover
+{
+    color: rgb(255, 253, 254) !important;
+    background-color: rgba(68, 62, 62, 0.623);
+    border-radius: 10px;
+}
+
+/* Page background */
+.insert-page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+}
+
+/* Card */
+.insert-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* Input */
+.form-group input {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.2);
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #e7549a;
+}
+
+
+
+
+
+
+
+/* Hero Section of Home Page */
+.hero-section {
+  background: linear-gradient(135deg, #ff69b4, #ff85c1);
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 1000px;
+}
+
+/* Hero text */
+.hero-section h1 {
+  font-weight: 700;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+}
+
+/* Hero button */
+.hero-section .btn-light {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-section .btn-light:hover {
+  background-color: #ffe0f0;
+  color: #850e49;
+}
+
+/* Features Section */
+.features-section {
+  margin-top: 50px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-card {
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  background-color: #fff;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card h4 {
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 40px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .feature-card {
+    margin-bottom: 20px;
+  }
+}
+
+
+
+
+/* Table View */
+.table-striped tbody tr:nth-of-type(odd) { background-color: #ffe0f0; }
+.table th, .table td { vertical-align: middle; }
+
+
+
+/*Modify  css*/
+
+/* Table View + Modify */
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #ffe0f0;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+.table input {
+  width: 100%;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+
+
+/* Contact Page Card & Form */
+.card {
+  border-radius: 12px;
+}
+
+.card h5 {
+  font-weight: 600;
+  color: #ff69b4;
+}
+
+/* Input focus */
+.form-control:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 5px rgba(255, 105, 180, 0.3);
+}
+
+/* Button hover */
+.submit-btn {
+  background-color: #ff69b4;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+  border-radius: 6px;
+}
+
+.submit-btn:hover {
+  background-color: #e7549a;
+}
+
+/* Alert */
+.alert {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .row.justify-content-center {
+    flex-direction: column;
+  }
+  .col-md-4, .col-md-6 {
+    margin-bottom: 20px;
+  }
+}
+
